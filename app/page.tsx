@@ -2,6 +2,12 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import AboutSection from "./components/AboutSection";
+import ServicesSection from "./components/ServicesSection";
+import StatsSection from "./components/StatsSection";
+import TestimonialsSection from "./components/TestimonialsSection";
+import LocationsSection from "./components/LocationsSection";
+import Footer from "./components/Footer";
 
 const navLinks = [
   { label: "Home", href: "#" },
@@ -554,6 +560,14 @@ export default function Home() {
           <option value="fr">Français</option>
         </select>
       </div>
+
+      {/* ── New Sections ── */}
+      <AboutSection />
+      <ServicesSection />
+      <StatsSection />
+      <TestimonialsSection />
+      <LocationsSection />
+      <Footer />
     </>
   );
 }
